@@ -86,6 +86,7 @@ def main() -> None:
     application.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle_city))
 
     logger.info("Bot is starting...")
+    
     application.run_polling()
 
 
